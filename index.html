@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Code Lookup</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 40px;
+        }
+        input {
+            padding: 10px;
+            font-size: 18px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 14px;
+            font-size: 16px;
+            margin-left: 6px;
+        }
+        .result {
+            margin-top: 25px;
+            font-size: 18px;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Enter Code</h2>
+
+<form onsubmit="lookup(); return false;">
+    <input type="text" id="codeInput">
+    <button type="submit">Submit</button>
+</form>
+
+<div class="result" id="output">Ready</div>
+
+<!-- ================= JSON DATA (FILE SAFE) ================= -->
+<script id="jsonData" type="application/json">
+[
+    {
+    "6a1": "N-O / F-Q / D-G / T-K / B-A / I-C",
+    "6a2": "A-P / B-O / I-D / C-Q / N-R / E-S",
+    "6a3": "F-B / H-C / J-I / O-E / A-B / G-N",
+    "6a4": "M-R / N-F / J-A / I-H / K-T / C-P",
+    "6a5": "T-Q / I-N / G-B / E-O / D-K / F-M",
+    "6a6": "D-T / S-P / B-F / R-M / H-J / N-I",
+    "6a7": "S-J / N-I / L-Q / H-F / J-O / G-C",
+    "6a8": "J-O / R-C / S-G / A-I / L-E / T-Q",
+    "6a9": "M-N / A-F / I-L / O-E / P-G / T-K",
+    "6a10": "B-Q / I-K / J-P / G-R / N-D / M-F",
+    "6a11": "R-F / K-S / P-G / L-O / J-A / D-B",
+    "6a12": "F-C / D-T / O-B / H-R / P-L / M-I",
+    "6a13": "I-G / M-R / L-B / J-T / E-C / Q-P",
+    "6a14": "R-H / B-S / T-N / L-F / M-D / E-C",
+    "6a15": "Q-F / G-M / T-A / M-D / B-H / K-C",
+    "6a16": "R-N / K-Q / E-O / D-A / L-P / F-G",
+    "6a17": "E-Q / P-F / J-H / M-C / A-L / J-F",
+    "6a18": "R-S / C-A / G-O / N-D / P-I / T-H",
+    "6a19": "Q-T / C-I / J-P / A-B / M-H / R-L",
+    "6a20": "I-H / L-A / F-N / Q-J / D-G / P-R",
+    "6a21": "B-K / E-I / A-L / N-G / H-T / C-O",
+    "6a22": "E-A / R-K / G-L / O-M / S-Q / F-H",
+    "6a23": "E-D / R-O / G-H / S-C / A-M / I-K",
+    "6a24": "B-J / P-K / C-I / N-G / H-D / T-S",
+    "6a25": "G-E / D-M / Q-N / L-J / T-I / S-C",
+    "6b1": "F-T / P-R / K-E / G-O / Q-M / D-C",
+    "6b2": "Q-L / E-D / S-A / O-M / J-F / T-I",
+    "6b3": "P-L / S-C / D-G / O-A / M-E / J-I",
+    "6b4": "T-G / M-Q / R-Q / N-P / H-I / F-O",
+    "6b5": "F-L / B-G / I-N / O-H / R-E / T-D",
+    "6b6": "K-L / F-R / H-T / S-D / B-E / N-I",
+    "6b7": "M-E / B-C / J-N / K-P / A-R / D-S",
+    "6b8": "O-J / F-P / M-S / R-T / E-C / D-K",
+    "6b9": "S-M / E-R / F-K / Q-H / L-D / N-G",
+    "6b10": "L-H / C-J / S-O / M-Q / R-D / E-F",
+    "6b11": "O-C / A-Q / T-M / N-E / R-G / P-S",
+    "6b12": "M-S / L-K / C-I / B-Q / P-D / T-F",
+    "6b13": "K-R / D-E / F-N / M-S / G-L / C-H",
+    "6b14": "H-I / D-C / S-L  / O-N / B-S / F-A",
+    "6b15": "S-R / E-C / D-F / R-T / B-E / H-S",
+    "6b16": "E-F / D-C / S-B / L-A / I-G / Q-R",
+    "6b17": "S-R / P-T / L-A / J-K / E-Q / I-B",
+    "6b18": "P-R / B-D / F-A / H-C / L-T / N-S",
+    "6b19": "C-F / M-T / Q-S / K-O / R-J / H-L",
+    "6b20": "P-T / B-G / M-N / K-Q / J-R / C-A",
+    "6b21": "E-O / J-K / N-I / H-A / F-Q / C-T",
+    "6b22": "E-P / S-C  / N-O / D-T / A-M / G-L",
+    "6b23": "B-I / K-E / I-N / O-P / D-Q / F-J",
+    "6b24": "D-R / I-S / J-B / G-H / K-P / Q-M",
+    "6b25": "L-F / O-K / B-C / P-R / G-A / N-I",
+    "6c1": "I-E / F-R / S-H / L-N / B-C / M-A",
+    "6c2": "A-F / I-B / S-E / C-N / D-Q / H-G",
+    "6c3": "B-C / M-C / F-R / H-S / J-T / E-D",
+    "6c4": "R-O / T-H / A-H / G-L / B-M / L-O",
+    "6c5": "D-K / H-L / C-P / S-M / Q-J / E-K",
+    "6c6": "N-T / Q-B / D-O / R-J / L-P / E-Q",
+    "6c7": "S-A / H-M / L-M / D-B / T-R / K-D",
+    "6c8": "N-Q / J-T / S-G / P-G / F-C / S-G",
+    "6c9": "B-R / J-H / K-M / N-A / O-B / C-T",
+    "6c10": "J-B / G-A / B-L / T-S / Q-F / C-B",
+    "6c11": "N-K / S-H / Q-F / E-G / O-B / L-C",
+    "6c12": "S-B / L-K / T-R / O-M / A-D / T-R",
+    "6c13": "P-M / Q-H / F-G / F-J / A-D / C-E",
+    "6c14": "J-P / B-S / F-A / O-D / Q-N / K-M",
+    "6c15": "D-E / P-H / D-P / T-F / L-H / M-B",
+    "6c16": "C-H / N-M / R-C / G-O / A-S / A-E",
+    "6c17": "F-L / R-B / B-O / D-T / K-L / N-Q",
+    "6c18": "L-N / Q-N / B-C / K-L / R-M / F-H",
+    "6c19": "D-T / N-C / R-P / E-T / O-B / C-K",
+    "6c20": "F-L / O-A / N-J / E-Q / B-K / G-S",
+    "6c21": "J-E / T-O / F-N / C-L / K-H / N-L",
+    "6c22": "T-F / J-H / E-O / D-S / A-M / P-K",
+    "6c23": "K-B / G-L / R-J / O-F / Q-J / N-R",
+    "6c24": "P-D / F-H / T-M / N-A / S-E / C-Q",
+    "6c25": "J-K / M-P / L-H / G-D / E-Q / A-B",
+    "6d1": "F-K / D-I / S-E / H-R / B-Q / P-J",
+    "6d2": "C-L / G-M / T-A / N-O / E-S / M-P",
+    "6d3": "A-J / I-C / L-F / O-B / G-H / N-Q",
+    "6d4": "Q-L / M-N / Q-R / E-H / R-Q / M-B",
+    "6d5": "J-K / A-C / L-O / D-P / G-F / N-S",
+    "6d6": "G-R / M-E / Q-O / C-T / N-A / J-L",
+    "6d7": "Q-L / P-K / E-A / G-O / J-S / M-F",
+    "6d8": "N-R / G-E / O-C / H-D / J-P / T-L",
+    "6d9": "G-R / J-P / C-H / T-L / K-R / M-A",
+    "6d10": "N-F / Q-B / O-R / J-A / D-B / L-E",
+    "6d11": "M-J / N-F / Q-P / K-C / T-P / H-S",
+    "6d12": "A-R / B-O / N-M / Q-P / J-S / F-P",
+    "6d13": "K-T / L-C / K-N / E-L / F-H / Q-B",
+    "6d14": "P-M / C-S / J-G / A-T / R-O / D-P",
+    "6d15": "F-A / C-G / E-B / K-N / H-J / N-R",
+    "6d16": "S-T  / D-L / Q-R / L-C / P-D / R-Q",
+    "6d18": "T-F / J-S  / E-O / P-O / B-K / Q-R",
+    "6d19": "L-M / G-J / K-C / M-A / D-E / L-D",
+    "6d20": "A-E / P-T / J-P / K-F / R-O / N-C",
+    "6d21": "Q-S / H-M / G-J / E-G / A-Q / O-H",
+    "6d22": "N-P / F-R / O-T / C-K / S-E / R-D",
+    "6d23": "B-A / H-C / C-L / P-K / T-N / O-L",
+    "6d24": "S-G / F-J / Q-D / S-C / J-K / H-O",
+    "6d25 ": "L-R / M-T / T-Q / N-G / P-B / N-J"
+  }
+]
+</script>
+<!-- ========================================================= -->
+
+<script>
+/* ===== LOAD JSON FROM SCRIPT TAG ===== */
+const data = JSON.parse(
+    document.getElementById("jsonData").textContent
+);
+
+function lookup() {
+    const input = document.getElementById("codeInput").value
+        .toLowerCase()
+        .trim();
+
+    const output = document.getElementById("output");
+    let results = [];
+
+    data.forEach((set, index) => {
+        if (input in set && set[input].trim() !== "") {
+            results.push(set[input].trim());
+        }
+    });
+
+    output.textContent = results.length
+        ? results.join("\n")
+        : "Code not found";
+}
+</script>
+
+</body>
+</html>
